@@ -2,7 +2,18 @@
 
 ## what to build?
 
-Grid Dashboard page that is responsive in desktop and mobile.
+Grid Dashboard page that is responsive in desktop and mobile. Dashboard is about project sharing and management site. this dashboard consist of:
+
+1. header that have:
+
+- profile picture.
+- profile name
+- action button (new, upload, share)
+
+1. main content (project list)
+2. sidebar (main nav menu, utility nav menu)
+3. anouncement
+4. trending
 
 ## steps
 
