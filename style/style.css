@@ -34,7 +34,8 @@ body {
     "Helvetica Neue",
     sans-serif;
   display: grid;
-  height: 100vh;
+  height: 100dvh;
+  overscroll-behavior: none;
   overflow-y: clip;
   grid-template: repeat(10, 1fr) / repeat(5, 1fr);
   grid-template-areas:
