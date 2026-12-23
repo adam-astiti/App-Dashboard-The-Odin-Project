@@ -252,7 +252,7 @@ svg path {
 
 @media (max-width: 900px) {
   body {
-    grid-template: repeat(10, minmax(0, 1fr)) / 4rem repeat(4, 1fr);
+    grid-template: repeat(10, minmax(0, 1fr)) / 3rem repeat(4, 1fr);
     grid-template-areas:
       "s h h h h"
       "s m m m m"
@@ -310,9 +310,12 @@ svg path {
   #buttonContainer button {
     font-size: 0rem;
   }
+  #buttonContainer {
+    gap: 5px;
+  }
   #buttonContainer button svg {
-    width: 30px;
-    height: 30px;
+    width: 15px;
+    height: 15px;
   }
   #projectContainer {
     grid-template-columns: 1fr;
@@ -320,10 +323,21 @@ svg path {
     grid-auto-rows: 100px;
   }
   #header #profileContainer #profilePicture {
-    width: 50px;
-    height: 50px;
+    width: 40px;
+    height: 40px;
+  }
+  #nameContainer {
+    font-size: 0.7rem;
+    gap: 5px;
   }
   #sidebar div div {
     width: 100%;
+  }
+  #profileName span {
+    font-size: 0rem;
+  }
+  .projectDescription {
+    font-size: 0rem;
+    background-color: blue;
   }
 }
