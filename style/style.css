@@ -63,6 +63,7 @@ body {
   font-weight: bold;
   padding-left: 10px;
   padding-top: 10px;
+  min-height: 0;
 }
 #sidebarTitle {
   display: flex;
@@ -223,11 +224,11 @@ svg path {
 }
 .projectItems {
   background-color: var(--color1);
-  padding: 10px;
+  padding: 20px;
   box-shadow: 5px 0px 5px 0px var(--color3);
   border-radius: 20px;
   font-weight: bold;
-  overflow-y: scroll;
+  overflow-y: clip;
   transition: ease 0.4s;
 }
 .projectItems:hover {
