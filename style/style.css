@@ -16,6 +16,8 @@
   --color1: whitesmoke;
   --color2: aliceblue;
   --color3: green;
+  overscroll-behavior: none;
+  overflow: hidden;
 }
 
 body {
@@ -114,6 +116,7 @@ body {
   box-shadow: 0px 1px rgb(0 0 0/ 0.2);
   z-index: 1;
   overflow-y: clip;
+  overflow-x: clip;
 }
 
 #profileContainer {
@@ -249,7 +252,7 @@ svg path {
 
 @media (max-width: 900px) {
   body {
-    grid-template: repeat(10, 1fr) / 4rem repeat(4, 1fr);
+    grid-template: repeat(10, minmax(0, 1fr)) / 4rem repeat(4, 1fr);
     grid-template-areas:
       "s h h h h"
       "s m m m m"
