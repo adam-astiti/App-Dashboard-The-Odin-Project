@@ -227,27 +227,108 @@ svg path {
   padding: 20px;
 }
 .projectItems {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
   background-color: var(--color1);
-  padding: 20px;
+  padding: 5px;
+  padding-left: 10px;
   box-shadow: 5px 0px 5px 0px var(--color3);
   border-radius: 20px;
   font-weight: bold;
   overflow-y: clip;
   transition: ease 0.4s;
 }
+.projectItems .projectIcon {
+  display: flex;
+  flex-direction: row;
+  justify-content: flex-end;
+  align-items: flex-end;
+  gap: 5px;
+  padding: 1em;
+  height: 25%;
+}
+.projectItems .projectIcon img {
+  width: 1.5em;
+  height: 1.5em;
+}
 .projectItems:hover {
   transform: scale(1.1);
 }
+.projectHeader {
+  flex-basis: 20%;
+}
 .projectDescription {
   font-weight: normal;
+  font-size: 0.7em;
+  flex-basis: 60%;
+  overflow-y: hidden;
 }
 .anouncement {
   background-color: var(--color1);
   grid-area: a;
+  padding: 5px;
+  box-shadow: 0px 5px 5px 0px var(--color3);
+  border-radius: 20px;
+  font-weight: bold;
+  overflow-y: scroll;
+  transition: ease 0.4s;
+}
+#anouncementList div p {
+  font-weight: normal;
 }
 .trending {
+  gap: 20px;
   background-color: var(--color1);
   grid-area: t;
+  padding: 5px;
+  box-shadow: 0px 5px 5px 0px var(--color3);
+  border-radius: 20px;
+  font-weight: bold;
+  overflow-y: clip;
+  transition: ease 0.4s;
+}
+.trending ol {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  padding-left: 10px;
+}
+.trending li {
+  list-style: none;
+}
+.trending ol li div {
+  display: grid;
+  grid-template: repeat(2, 1.5rem) / 3rem 1fr;
+  box-sizing: border-box;
+  column-gap: 10px;
+  grid-template-areas:
+    "i h"
+    "i p";
+}
+li div img {
+  width: 100%;
+  height: 100%;
+  grid-area: i;
+  border-radius: 50%;
+}
+
+li div h3 {
+  grid-area: h;
+  font-size: 0.8rem;
+  margin: 0;
+  align-self: center;
+  overflow: hidden;
+}
+li div p {
+  grid-area: p;
+  margin: 0;
+  align-self: center;
+  font-weight: normal;
+}
+#sidebar div #trending2,
+#sidebar div #anouncement2 {
+  display: none;
 }
 
 @media (max-width: 900px) {
@@ -264,6 +345,15 @@ svg path {
       "s m m m m"
       "s m m m m"
       "s m m m m";
+  }
+  .trending ol li div {
+    grid-template: repeat(2, 1rem) / 2rem 1fr;
+    grid-template-areas:
+      "i p"
+      "i p";
+  }
+  li div h3 {
+    display: none;
   }
   #buttonContainer {
     gap: 15px;
@@ -305,6 +395,14 @@ svg path {
       "p p p p"
       "p p p p";
   }
+  .anouncement,
+  .trending {
+    display: none;
+  }
+  #sidebar div #trending2,
+  #sidebar div #anouncement2 {
+    display: flex;
+  }
 }
 @media (max-width: 550px) {
   #buttonContainer button {
@@ -319,8 +417,11 @@ svg path {
   }
   #projectContainer {
     grid-template-columns: 1fr;
-    grid-template-rows: 100px;
-    grid-auto-rows: 100px;
+    grid-template-rows: 150px;
+    grid-auto-rows: 120px;
+  }
+  .projectHeader {
+    font-size: 1rem;
   }
   #header #profileContainer #profilePicture {
     width: 40px;
@@ -334,10 +435,9 @@ svg path {
     width: 100%;
   }
   #profileName span {
-    font-size: 0rem;
+    display: none;
   }
   .projectDescription {
-    font-size: 0rem;
-    background-color: blue;
+    display: none;
   }
 }
